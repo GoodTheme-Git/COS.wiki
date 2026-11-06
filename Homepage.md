@@ -1,0 +1,2 @@
+## _**Welcome to the COS wiki! **_
+The Channel Operating System (COS if you don't have time,) is a long-term vibecoded project. Don't be too mean, because COS took months, and all of the actual code/some documents were written by me and some other humans, and most of the idea was by me. I've also installed COS on a gateway laptop from 2006, so COS will practically run on anything. _**COS IS VERY MUCH BETA, SO DON'T USE IT FOR YOUR MAIN OS!**_
